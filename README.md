@@ -1,3 +1,3 @@
-# tuggsy.com
+# manzoni.work
 
-Portfolio and CV of Pablo Manzoni. Static site, no build step, served by GitHub Pages.
+Personal website of Pablo Manzoni, product designer. Static HTML served with GitHub Pages.
